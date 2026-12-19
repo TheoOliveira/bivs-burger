@@ -1,0 +1,11 @@
+name = "bivs-burger-landing"
+type = "javascript"
+account_id = ""
+workers_dev = true
+main = "build/index.js"
+site = { bucket = "build/client" }
+
+[env.production]
+name = "bivs-burger-landing-prod"
+route = "bivsburger.com/*"
+zone_id = ""

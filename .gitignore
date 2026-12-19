@@ -1,0 +1,14 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/package
+.env
+.env.local
+.env.*.local
+*.pem
+dist/
+.vercel
+.output
+vite.config.ts.timestamp-*.mjs
+*.log
