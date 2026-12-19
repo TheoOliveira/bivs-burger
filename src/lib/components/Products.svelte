@@ -24,37 +24,37 @@
 			name: 'BIVS Clássico',
 			description: 'Hambúrguer 180g, queijo, alface, tomate e maionese especial',
 			price: 'R$ 32,00',
-			emoji: '🍔'
+			image: '/images/burger1.jpg'
 		},
 		{
 			name: 'BIVS Premium',
 			description: 'Hambúrguer 200g, bacon, queijo cheddar, cebola roxa e molho especial',
 			price: 'R$ 42,00',
-			emoji: '👑'
+			image: '/images/burger4.jpg'
 		},
 		{
 			name: 'BIVS Duplo',
 			description: 'Dois hambúrgueres 150g, dois queijos, bacon, e todos os acompanhamentos',
 			price: 'R$ 48,00',
-			emoji: '💪'
+			image: '/images/burger1.jpg'
 		},
 		{
 			name: 'BIVS Vegetariano',
 			description: 'Burger de grão de bico, alface, tomate, cebola roxa e maionese de alho',
 			price: 'R$ 35,00',
-			emoji: '🌱'
+			image: '/images/burger4.jpg'
 		},
 		{
 			name: 'Batata Frita Premium',
 			description: 'Batata crocante com tempero especial e maionese da casa',
 			price: 'R$ 15,00',
-			emoji: '🍟'
+			image: '/images/burger1.jpg'
 		},
 		{
 			name: 'Refrigerante',
 			description: 'Refrigerante gelado de marca premium',
 			price: 'R$ 8,00',
-			emoji: '🥤'
+			image: '/images/burger4.jpg'
 		}
 	];
 </script>
@@ -71,23 +71,25 @@
 		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
 			{#each products as product, i}
 				<div
-					class="p-6 md:p-8 rounded-lg bg-dark-bg border border-orange/20 hover:border-orange/50 transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-orange/20"
+					class="rounded-lg bg-dark-bg border border-orange/20 hover:border-orange/50 transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-orange/20 overflow-hidden"
 					class:opacity-0={!isVisible}
 					class:translate-y-8={!isVisible}
 					class:opacity-100={isVisible}
 					class:translate-y-0={isVisible}
 					style={`transition-delay: ${isVisible ? i * 80 : 0}ms`}
 				>
-					<div class="text-6xl mb-4">{product.emoji}</div>
-					<h3 class="text-2xl font-bold text-white mb-3">{product.name}</h3>
-					<p class="text-gray-400 mb-6 text-sm">{product.description}</p>
-					<div class="flex justify-between items-center">
-						<span class="text-2xl font-black text-orange">{product.price}</span>
-						<button
-							class="px-4 py-2 bg-orange text-white font-bold rounded hover:bg-orange/90 transition-all duration-300"
-						>
-							Pedir
-						</button>
+					<img src={product.image} alt={product.name} class="w-full h-48 object-cover" />
+					<div class="p-6 md:p-8">
+						<h3 class="text-2xl font-bold text-white mb-3">{product.name}</h3>
+						<p class="text-gray-400 mb-6 text-sm">{product.description}</p>
+						<div class="flex justify-between items-center">
+							<span class="text-2xl font-black text-orange">{product.price}</span>
+							<button
+								class="px-4 py-2 bg-orange text-white font-bold rounded hover:bg-orange/90 transition-all duration-300"
+							>
+								Pedir
+							</button>
+						</div>
 					</div>
 				</div>
 			{/each}
