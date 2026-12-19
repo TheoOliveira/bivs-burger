@@ -1,0 +1,39 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="98" fill="#FF6B35" stroke="#fff" stroke-width="3"/>
+  <circle cx="100" cy="100" r="90" fill="#fff"/>
+  
+  <!-- Hamburger burger -->
+  <g transform="translate(100, 100)">
+    <!-- Top bun with sesame -->
+    <ellipse cx="0" cy="-28" rx="38" ry="20" fill="#D4A574"/>
+    <path d="M -38,-28 Q -38,-38 0,-42 Q 38,-38 38,-28" fill="#E8B88C"/>
+    
+    <!-- Sesame seeds -->
+    <circle cx="-18" cy="-35" r="3" fill="#FFE4B5"/>
+    <circle cx="-2" cy="-36" r="3" fill="#FFE4B5"/>
+    <circle cx="16" cy="-35" r="3" fill="#FFE4B5"/>
+    <circle cx="-10" cy="-30" r="2" fill="#FFE4B5"/>
+    <circle cx="8" cy="-30" r="2" fill="#FFE4B5"/>
+    
+    <!-- Lettuce layer -->
+    <ellipse cx="0" cy="-10" rx="40" ry="13" fill="#7CB342" opacity="0.9"/>
+    
+    <!-- Cheese slice -->
+    <rect x="-35" y="2" width="70" height="12" fill="#FDD835" opacity="0.95"/>
+    
+    <!-- Tomato slice -->
+    <ellipse cx="0" cy="18" rx="38" ry="11" fill="#D32F2F" opacity="0.85"/>
+    
+    <!-- Beef patty -->
+    <ellipse cx="0" cy="30" rx="38" ry="14" fill="#6D4C41"/>
+    <ellipse cx="0" cy="29" rx="38" ry="12" fill="#8D6E63"/>
+    
+    <!-- Bottom bun -->
+    <ellipse cx="0" cy="45" rx="38" ry="17" fill="#D4A574"/>
+    <path d="M -38,45 Q -38,56 0,60 Q 38,56 38,45" fill="#C19A6B"/>
+  </g>
+  
+  <!-- Brand text -->
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#FF6B35" text-anchor="middle" letter-spacing="2">BIVS</text>
+</svg>

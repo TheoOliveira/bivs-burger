@@ -32,11 +32,9 @@
 			class:opacity-100={isLoaded}
 			class:translate-y-0={isLoaded}
 		>
-			<!-- Logo placeholder -->
-			<div class="mb-8 inline-block">
-				<div class="w-20 h-20 bg-orange rounded-full flex items-center justify-center">
-					<span class="text-3xl font-black text-white">B</span>
-				</div>
+			<!-- Logo -->
+			<div class="mb-8 inline-block w-32 h-32">
+				<img src="/logo.svg" alt="BIVS Burger Logo" class="w-full h-full" />
 			</div>
 
 			<h1 class="text-5xl md:text-7xl font-black mb-6 text-white leading-tight">
